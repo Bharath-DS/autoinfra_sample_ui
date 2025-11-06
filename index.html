@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Infra - Cloud Deployment Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>☁️ Auto Infra</h1>
+    <p>Automated Cloud Infrastructure Deployment</p>
+  </header>
+
+  <main>
+    <section class="deploy-section">
+      <h2>🚀 Deploy Infrastructure</h2>
+      <form id="deployForm">
+        <label>Project Name:</label>
+        <input type="text" id="projectName" placeholder="e.g. HealEagleApp" required />
+
+        <label>AWS Region:</label>
+        <select id="awsRegion" required>
+          <option value="ap-south-1">Asia Pacific (Mumbai)</option>
+          <option value="us-east-1">US East (N. Virginia)</option>
+          <option value="eu-west-1">Europe (Ireland)</option>
+        </select>
+
+        <label>Instance Type:</label>
+        <select id="instanceType" required>
+          <option value="t2.micro">t2.micro</option>
+          <option value="t2.small">t2.small</option>
+          <option value="t3.medium">t3.medium</option>
+        </select>
+
+        <button type="submit" id="deployBtn">Deploy Infrastructure</button>
+      </form>
+
+      <div id="statusContainer">
+        <h3>Status:</h3>
+        <pre id="statusOutput">Waiting for deployment...</pre>
+      </div>
+    </section>
+
+    <section class="output-section">
+      <h2>📦 Deployment Output</h2>
+      <pre id="outputResult">No output yet.</pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Auto Infra | All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
